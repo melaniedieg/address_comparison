@@ -2,6 +2,8 @@
 
 This project compares how three sources represent addresses for the same New York City buildings. It accompanied a poster presented at New York GeoCon 2025.
 
+**[View the GeoCon 2025 poster (PDF)](NYC_Address_Datasets_GeoCon_2025_Poster.pdf)**
+
 ## What I compared
 
 - **Property Address Directory (PAD)** from NYC Department of City Planning, including records stored as house-number ranges.
