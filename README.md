@@ -5,8 +5,8 @@ This project compares how three sources represent addresses for the same New Yor
 ## What I compared
 
 - **Property Address Directory (PAD)** from NYC Department of City Planning, including records stored as house-number ranges.
-- **Citywide Street Centerline (CSCL) address points**, which represent individual addresses.
-- **USPS address records** from a building-level composite file.
+- **City Street Centerline (CSCL) address points**, which represent individual addresses.
+- **USPS address records** obtained through Melissa and linked to BINs in NYC Emergency Management’s Building Composite dataset.
 
 ## How I checked agreement
 
@@ -14,7 +14,9 @@ I standardized building identification numbers (BINs), borough codes, ZIP codes,
 
 ## What I found
 
-The saved comparison includes about **1.08 million BINs**. The output shows BINs with the same single key in all three sources and others where PAD and CSCL share a key while the USPS extract has a different one for the same BIN. Address ranges can also produce large differences in coverage. In one example, PAD yielded **859 comparison keys** for a BIN, and CSCL showed **one**, which PAD also contained. A shared key can therefore coexist with very low overall overlap.
+The GeoCon poster reports results for **1,082,707 BINs**. USPS and CSCL had the strongest citywide agreement (mean Jaccard **0.940**), while PAD and USPS had the weakest pairwise agreement (**0.738**). Mean three-source agreement was **0.729**. PAD averaged **1.67** address keys per BIN, compared with **1.00** for CSCL and **0.97** for USPS, so the sources differed in both the keys they shared and how many they listed.
+
+I also mapped mean three-source overlap by Neighborhood Tabulation Area. Low-overlap clusters included places with atypical building stock or addressing, such as JFK Airport, the Brooklyn Navy Yard, and Rikers Island. Among areas with a more typical mix of buildings, Park Slope averaged **0.917**, compared with **0.497** in the Financial District–Battery Park City. These patterns suggest questions about building form and addressing conventions for follow-up.
 
 ## Notebooks
 
